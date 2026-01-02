@@ -11,7 +11,7 @@ class _homepageState extends State<homepage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-      title: Text('Flutter Demo'),
+      title: Text('Flutter '),
       ),
     );
   }
